@@ -1,5 +1,20 @@
 # Gasto de fin de ejercicio en la contratación del Ministerio de Defensa (2017–2026)
 
+> **🇬🇧 In 30 seconds**
+>
+> **Question:** Does Spain's Ministry of Defence award more of its contracts at the end of the year than the rest of the central government?
+>
+> **Data:** 10 years (2017–2026) of public procurement data (PLACSP), budget execution (IGAE) and year-end closing orders (BOE). Public data only, aggregated, no names.
+>
+> **Key findings**
+> - Defence awards **27.3 %** of its ordinary contract value in November–December, vs **22.1 %** for the rest of central government (higher in 8 of 9 years).
+> - It is the only area where **competition gets worse at year-end**: single-bid awards +3.2 pp and non-advertised negotiated procedures +3.0 pp (both fall elsewhere). Robust across 12 rule variants.
+> - **Maintenance and repair** (39 % of Defence services) drives much of the gap: 23.1 % at year-end vs 16.8 %.
+> - A **public forecast** for 2026 was published before November and will be checked in January 2027.
+>
+> **Tools:** Power BI (semantic model, DAX, Power Query, custom theme) · Python · JavaScript for data extraction.
+>
+> *A statistical signal is not an irregularity. This is an analysis of incentives, not an audit.*
 ¿Se concentra la contratación del Ministerio de Defensa en noviembre y diciembre más de lo que explica el calendario normal? Este proyecto lo mide con datos públicos, como un problema de incentivos ("gástalo o piérdelo") y no de personas, y separa los picos explicables de los que merecen una segunda mirada.
 
 **Herramientas:** Power BI (modelo semántico, DAX, Power Query, tema propio `DefensaSobrio`), Python y JavaScript para la extracción de datos.
