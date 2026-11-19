@@ -30,6 +30,15 @@ Si se cumple lo habitual, acertarán casi todas. Lo interesante será cuáles fa
 - **Accidente ferroviario de Urda (Toledo), 28 de octubre.** La UME se ha desplegado con unos 200 efectivos el primer día (suceso E08). Puede añadir gasto de emergencia en noviembre-diciembre, sobre todo negociado sin publicidad y tramitación urgente, lo que reforzaría P7. Por importe debería ser pequeño frente al cierre; el despliegue de referencia es el de la DANA de 2024, con miles de militares durante semanas (E05). Al contrastar la predicción en enero, se revisará si este suceso explica alguna desviación.
 - **2025 fue excepcional en programas especiales:** 22 expedientes en noviembre-diciembre. P11 solo pide uno, sin cifra, porque el importe de estos programas no se puede predecir con los datos públicos.
 
+## Novedades tras fijar la predicción (19/11/2026)
+
+Esto se añadió después del 29 de octubre y **no cambia ninguna predicción**: sirve para interpretar los resultados en enero.
+
+- **Orden de cierre de 2026** (Orden HAC/1184/2026, BOE de 9 de noviembre; suceso C26): el envío a fiscalización del compromiso termina el **30 de noviembre**, el plazo más temprano de 2017-2026 (antes, entre el 3 y el 9 de diciembre). Encaja con P8 (pico del 16 al 30 de noviembre). P9 y P10 se medirán con ese plazo.
+- **Excepción para Defensa** (suceso P11): la orden deja fuera de sus plazos los gastos financiados con la transferencia de 7 de julio de 2026 (munición y explosivos, capacidades vinculadas a la OTAN y sostenimiento de nuevas capacidades). Esa parte puede seguir adjudicándose en diciembre, lo que podría atenuar la caída de Defensa tras el plazo y jugar en contra de P9 y, sobre todo, de P10.
+- **13 contratos y acuerdos autorizados el 10 de noviembre** (suceso P12), por 11.860 M€ de valor estimado: si se adjudican antes del 31 de diciembre, P11 se cumplirá con holgura. Como son expedientes de 100 M€ o más, no entran en el importe ordinario de P1 a P7.
+- **Accidente de Urda** (suceso E08): la UME llegó a 250 efectivos según el Ministerio de Defensa.
+
 ## Cómo se comprueba
 
 1. En enero de 2027, al hacer los pasos de «Enero de 2027» del README, `placsp_anios.csv` marcará 2026 como completo.
