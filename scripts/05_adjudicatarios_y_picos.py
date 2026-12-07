@@ -26,7 +26,9 @@ Clasificación (en este orden):
                                       que el mismo órgano adjudica en nov-dic con la misma clase CPV (5 dígitos) en 3 años o más.
                                       Comprar material en diciembre todos los años NO cuenta como renovación: es el patrón que se estudia.
   Crédito tardío                      si el crédito del año llegó a mitad de año (presupuesto publicado en julio en 2017 y 2018;
-                                      Plan Industrial y Tecnológico de abril de 2025 para la Secretaría de Estado de Defensa):
+                                      Plan Industrial y Tecnológico de abril de 2025 y transferencias de julio y septiembre de 2026,
+                                      las dos solo para la Secretaría de Estado de Defensa; la de 2026 se fijó el 7/12/2026, antes
+                                      de extraer los datos de noviembre y diciembre):
                                       Explicable con cuota ordinaria < 50 %, A vigilar con 50 % o más.
   Sin explicar                        si la cuota ordinaria >= 50 %.
   A vigilar                           el resto (cuota ordinaria entre 33,3 % y 50 %).
@@ -166,7 +168,8 @@ F=[x for x in FILAS if x['s14'] and not x['marco'] and not x['menor'] and x['ani
 SUC=list(csv.DictReader(open(SUCESOS,encoding='utf-8-sig'),delimiter=';'))
 LB=2/12
 CREDITO_TARDIO={(2017,None):'P01 (PGE 2017 publicados el 28 de junio)',(2018,None):'P02 (PGE 2018 publicados el 4 de julio)',
-                (2025,'Secretaría de Estado de Defensa'):'P08 (Plan Industrial y Tecnológico, abril de 2025)'}
+                (2025,'Secretaría de Estado de Defensa'):'P08 (Plan Industrial y Tecnológico, abril de 2025)',
+                (2026,'Secretaría de Estado de Defensa'):'P11 y P10 (transferencias de crédito de julio y septiembre de 2026)'}
 def credito_tardio(anio,rama):
     return CREDITO_TARDIO.get((anio,None)) or CREDITO_TARDIO.get((anio,rama))
 # Renovaciones anuales: (órgano, CPV a 5 dígitos) con adjudicación en nov-dic en 3 años o más

@@ -46,6 +46,7 @@ Tampoco cambia ninguna predicción.
 - **Gobierno en funciones desde el 30 de noviembre** (suceso G04), tras las elecciones generales del 29. Puede retrasar a 2027 la adjudicación de los programas grandes.
 - **Más autorizaciones del Consejo de Ministros:** el 3 de noviembre, siete expedientes por 4.200 M€ de valor estimado, de los que dos contratos suman 3.741 M€ (suceso P13); el 1 de diciembre, cuatro acuerdos marco por 411 M€ (suceso P14), que no cuentan en el importe analizado.
 - **P11 no está asegurada.** Autorizar no es adjudicar: un [análisis de prensa](https://diariodia.es/2026/11/25/defensa-autorizo-26-303-millones-antes-del-29-n-con-grandes-contratos-pendientes-de-firma-publica/) publicado el 25 de noviembre suma 26.303,5 M€ en acuerdos de Defensa entre el 6 de octubre y el 17 de noviembre (23.579,5 sin duplicidades entre contratos y préstamos) y no encontró constancia pública de la firma de los grandes contratos.
+- **Regla de picos fijada antes de ver los datos:** al clasificar los picos de 2026, la Secretaría de Estado de Defensa cuenta como rama con crédito tardío, igual que en 2025, por las transferencias de julio y septiembre (sucesos P11 y P10). No afecta a ninguna de las 11 predicciones.
 
 ## Cómo se comprueba
 
