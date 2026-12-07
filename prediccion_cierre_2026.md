@@ -39,6 +39,14 @@ Esto se añadió después del 29 de octubre y **no cambia ninguna predicción**:
 - **13 contratos y acuerdos autorizados el 10 de noviembre** (suceso P12), por 11.860 M€ de valor estimado: si se adjudican antes del 31 de diciembre, P11 se cumplirá con holgura. Como son expedientes de 100 M€ o más, no entran en el importe ordinario de P1 a P7.
 - **Accidente de Urda** (suceso E08): la UME llegó a 250 efectivos según el Ministerio de Defensa.
 
+## Novedades (7/12/2026)
+
+Tampoco cambia ninguna predicción.
+
+- **Gobierno en funciones desde el 30 de noviembre** (suceso G04), tras las elecciones generales del 29. Puede retrasar a 2027 la adjudicación de los programas grandes.
+- **Más autorizaciones del Consejo de Ministros:** el 3 de noviembre, siete expedientes por 4.200 M€ de valor estimado, de los que dos contratos suman 3.741 M€ (suceso P13); el 1 de diciembre, cuatro acuerdos marco por 411 M€ (suceso P14), que no cuentan en el importe analizado.
+- **P11 no está asegurada.** Autorizar no es adjudicar: un [análisis de prensa](https://diariodia.es/2026/11/25/defensa-autorizo-26-303-millones-antes-del-29-n-con-grandes-contratos-pendientes-de-firma-publica/) publicado el 25 de noviembre suma 26.303,5 M€ en acuerdos de Defensa entre el 6 de octubre y el 17 de noviembre (23.579,5 sin duplicidades entre contratos y préstamos) y no encontró constancia pública de la firma de los grandes contratos.
+
 ## Cómo se comprueba
 
 1. En enero de 2027, al hacer los pasos de «Enero de 2027» del README, `placsp_anios.csv` marcará 2026 como completo.
